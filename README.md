@@ -17,4 +17,4 @@ This project is developed as part of our T.Y.B.Sc. (CS) Agile Process practical 
 
 ## Branching Strategy
 - main: Final, stable, approved code
-- feature/*: Individual feature development branches
+- feature/*: Individual feature development branches.
